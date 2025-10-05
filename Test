@@ -1,0 +1,199 @@
+interface LabeledValue {
+  key: string;
+  value: string;
+}
+
+interface Translations {
+  chooseLanguage: string;
+  emailTitle: string;
+  emailDescription: string;
+  emailPlaceholder: string;
+  emailButton: string;
+  otpTitle: string;
+  otpDescription: string;
+  otpButton: string;
+  otpResendPrompt: string;
+  otpResendButton: string;
+  flavorTitle: string;
+  flavorDescription: string;
+  flavors: LabeledValue[];
+  flavorButton: string;
+  npsTitle: string;
+  npsDescription: string;
+  npsNotLikely: string;
+  npsExtremelyLikely: string;
+  feedbackTitle: string;
+  feedbackDescription: string;
+  feedbackPlaceholder: string;
+  feedbackButton: string;
+  contactTitle: string;
+  contactDescription: string;
+  contactPhoneLabel: string;
+  contactPhonePlaceholder: string;
+  contactCountryLabel: string;
+  contactCountryPlaceholder: string;
+  countries: LabeledValue[];
+  contactButton: string;
+  thankYouTitle: string;
+  thankYouDescription: string;
+  summaryTitle: string;
+  summaryScore: string;
+  summaryFlavor: string;
+  summaryFeedback: string;
+  summaryEmail: string;
+  summaryPhone: string;
+  summaryCountry: string;
+  summaryNotProvided: string;
+  exportButton: string;
+  restartButton: string;
+  footerText: string;
+}
+
+export const translations: { en: Translations; ar: Translations } = {
+  en: {
+    chooseLanguage: "Choose your language",
+    emailTitle: "Start Your Feedback Journey",
+    emailDescription: "First, please enter your email to receive a verification code.",
+    emailPlaceholder: "you@example.com",
+    emailButton: "Send Verification Code",
+    otpTitle: "Verify Your Email",
+    otpDescription: "We've sent a 6-digit code to",
+    otpButton: "Verify & Continue",
+    otpResendPrompt: "Didn't receive the code?",
+    otpResendButton: "Resend",
+    flavorTitle: "A quick question...",
+    flavorDescription: "What is your favorite flavor(s)? Select all that apply.",
+    flavors: [
+      { key: "Chocolate", value: "Chocolate" },
+      { key: "Vanilla", value: "Vanilla" },
+      { key: "Strawberry", value: "Strawberry" },
+      { key: "Mint Chocolate Chip", value: "Mint Chocolate Chip" },
+      { key: "Cookie Dough", value: "Cookie Dough" },
+      { key: "Rocky Road", value: "Rocky Road" },
+      { key: "Pistachio", value: "Pistachio" },
+      { key: "Coffee", value: "Coffee" },
+      { key: "Salted Caramel", value: "Salted Caramel" },
+      { key: "Butter Pecan", value: "Butter Pecan" },
+      { key: "Neapolitan", value: "Neapolitan" },
+      { key: "Other", value: "Other" },
+    ],
+    flavorButton: "Continue",
+    npsTitle: "How likely are you to recommend us to a friend or colleague?",
+    npsDescription: "Your feedback helps us improve.",
+    npsNotLikely: "Not at all likely",
+    npsExtremelyLikely: "Extremely likely",
+    feedbackTitle: "We're sorry to hear that.",
+    feedbackDescription: "What could we do to improve your experience?",
+    feedbackPlaceholder: "Your feedback is invaluable to us...",
+    feedbackButton: "Continue",
+    contactTitle: "One last step!",
+    contactDescription: "Optionally, leave your details for a follow-up.",
+    contactPhoneLabel: "Contact Number",
+    contactPhonePlaceholder: "+1 (555) 987-6543",
+    contactCountryLabel: "Country *",
+    contactCountryPlaceholder: "Select a country",
+    countries: [
+      { key: "United States", value: "United States" }, { key: "Canada", value: "Canada" }, { key: "Mexico", value: "Mexico" },
+      { key: "United Kingdom", value: "United Kingdom" }, { key: "Germany", value: "Germany" }, { key: "France", value: "France" },
+      { key: "Japan", value: "Japan" }, { key: "China", value: "China" }, { key: "India", value: "India" }, { key: "Brazil", value: "Brazil" },
+      { key: "Australia", value: "Australia" }, { key: "South Africa", value: "South Africa" }, { key: "Argentina", value: "Argentina" },
+      { key: "Belgium", value: "Belgium" }, { key: "Chile", value: "Chile" }, { key: "Colombia", value: "Colombia" },
+      { key: "Denmark", value: "Denmark" }, { key: "Egypt", value: "Egypt" }, { key: "Finland", value: "Finland" },
+      { key: "Greece", value: "Greece" }, { key: "Hungary", value: "Hungary" }, { key: "Indonesia", value: "Indonesia" },
+      { key: "Ireland", value: "Ireland" }, { key: "Israel", value: "Israel" }, { key: "Italy", value: "Italy" },
+      { key: "Malaysia", value: "Malaysia" }, { key: "Netherlands", value: "Netherlands" }, { key: "New Zealand", value: "New Zealand" },
+      { key: "Norway", value: "Norway" }, { key: "Philippines", value: "Philippines" }, { key: "Poland", value: "Poland" },
+      { key: "Portugal", value: "Portugal" }, { key: "Russia", value: "Russia" }, { key: "Saudi Arabia", value: "Saudi Arabia" },
+      { key: "Singapore", value: "Singapore" }, { key: "South Korea", value: "South Korea" }, { key: "Spain", value: "Spain" },
+      { key: "Sweden", value: "Sweden" }, { key: "Switzerland", value: "Switzerland" }, { key: "Thailand", value: "Thailand" },
+      { key: "Turkey", value: "Turkey" }, { key: "United Arab Emirates", value: "United Arab Emirates" }, { key: "Vietnam", value: "Vietnam" }
+    ],
+    contactButton: "Submit Survey",
+    thankYouTitle: "Thank You!",
+    thankYouDescription: "Your feedback has been received. We appreciate you taking the time to help us improve our service.",
+    summaryTitle: "Your Submission Summary",
+    summaryScore: "NPS Score:",
+    summaryFlavor: "Favorite Flavor(s):",
+    summaryFeedback: "Feedback:",
+    summaryEmail: "Email:",
+    summaryPhone: "Phone:",
+    summaryCountry: "Country:",
+    summaryNotProvided: "Not provided",
+    exportButton: "Export to Excel (CSV)",
+    restartButton: "Start New Survey",
+    footerText: "Powered by NPS Survey Pro",
+  },
+  ar: {
+    chooseLanguage: "اختر لغتك",
+    emailTitle: "ابدأ رحلة ملاحظاتك",
+    emailDescription: "أولاً، يرجى إدخال بريدك الإلكتروني لتلقي رمز التحقق.",
+    emailPlaceholder: "you@example.com",
+    emailButton: "إرسال رمز التحقق",
+    otpTitle: "تحقق من بريدك الإلكتروني",
+    otpDescription: "لقد أرسلنا رمزًا مكونًا من 6 أرقام إلى",
+    otpButton: "التحقق والمتابعة",
+    otpResendPrompt: "لم تستلم الرمز؟",
+    otpResendButton: "إعادة الإرسال",
+    flavorTitle: "سؤال سريع...",
+    flavorDescription: "ما هي نكهتك (نكهاتك) المفضلة؟ اختر كل ما ينطبق.",
+    flavors: [
+      { key: "Chocolate", value: "شوكولاتة" },
+      { key: "Vanilla", value: "فانيليا" },
+      { key: "Strawberry", value: "فراولة" },
+      { key: "Mint Chocolate Chip", value: "نعناع برقائق الشوكولاتة" },
+      { key: "Cookie Dough", value: "عجين الكوكيز" },
+      { key: "Rocky Road", value: "روكي رود" },
+      { key: "Pistachio", value: "فستق" },
+      { key: "Coffee", value: "قهوة" },
+      { key: "Salted Caramel", value: "كراميل مملح" },
+      { key: "Butter Pecan", value: "زبدة البيكان" },
+      { key: "Neapolitan", value: "نابوليتان" },
+      { key: "Other", value: "أخرى" },
+    ],
+    flavorButton: "متابعة",
+    npsTitle: "ما مدى احتمالية أن توصي بنا لصديق أو زميل؟",
+    npsDescription: "ملاحظاتك تساعدنا على التحسن.",
+    npsNotLikely: "غير محتمل على الإطلاق",
+    npsExtremelyLikely: "محتمل للغاية",
+    feedbackTitle: "نأسف لسماع ذلك.",
+    feedbackDescription: "ما الذي يمكننا فعله لتحسين تجربتك؟",
+    feedbackPlaceholder: "ملاحظاتك لا تقدر بثمن بالنسبة لنا...",
+    feedbackButton: "متابعة",
+    contactTitle: "خطوة أخيرة!",
+    contactDescription: "اختياريًا، اترك تفاصيلك للمتابعة.",
+    contactPhoneLabel: "رقم الاتصال",
+    contactPhonePlaceholder: "+966 (555) 987-6543",
+    contactCountryLabel: "الدولة *",
+    contactCountryPlaceholder: "اختر دولة",
+    countries: [
+      { key: "United States", value: "الولايات المتحدة" }, { key: "Canada", value: "كندا" }, { key: "Mexico", value: "المكسيك" },
+      { key: "United Kingdom", value: "المملكة المتحدة" }, { key: "Germany", value: "ألمانيا" }, { key: "France", value: "فرنسا" },
+      { key: "Japan", value: "اليابان" }, { key: "China", value: "الصين" }, { key: "India", value: "الهند" }, { key: "Brazil", value: "البرازيل" },
+      { key: "Australia", value: "أستراليا" }, { key: "South Africa", value: "جنوب أفريقيا" }, { key: "Argentina", value: "الأرجنتين" },
+      { key: "Belgium", value: "بلجيكا" }, { key: "Chile", value: "تشيلي" }, { key: "Colombia", value: "كولومبيا" },
+      { key: "Denmark", value: "الدنمارك" }, { key: "Egypt", value: "مصر" }, { key: "Finland", value: "فنلندا" },
+      { key: "Greece", value: "اليونان" }, { key: "Hungary", value: "المجر" }, { key: "Indonesia", value: "إندونيسيا" },
+      { key: "Ireland", value: "أيرلندا" }, { key: "Israel", value: "إسرائيل" }, { key: "Italy", value: "إيطاليا" },
+      { key: "Malaysia", value: "ماليزيا" }, { key: "Netherlands", value: "هولندا" }, { key: "New Zealand", value: "نيوزيلندا" },
+      { key: "Norway", value: "النرويج" }, { key: "Philippines", value: "الفلبين" }, { key: "Poland", value: "بولندا" },
+      { key: "Portugal", value: "البرتغال" }, { key: "Russia", value: "روسيا" }, { key: "Saudi Arabia", value: "المملكة العربية السعودية" },
+      { key: "Singapore", value: "سنغافورة" }, { key: "South Korea", value: "كوريا الجنوبية" }, { key: "Spain", value: "إسبانيا" },
+      { key: "Sweden", value: "السويد" }, { key: "Switzerland", value: "سويسرا" }, { key: "Thailand", value: "تايلاند" },
+      { key: "Turkey", value: "تركيا" }, { key: "United Arab Emirates", value: "الإمارات العربية المتحدة" }, { key: "Vietnam", value: "فيتنام" }
+    ],
+    contactButton: "إرسال الاستبيان",
+    thankYouTitle: "شكرًا لك!",
+    thankYouDescription: "تم استلام ملاحظاتك. نحن نقدر وقتك لمساعدتنا في تحسين خدمتنا.",
+    summaryTitle: "ملخص إرسالك",
+    summaryScore: "درجة NPS:",
+    summaryFlavor: "النكهة (النكهات) المفضلة:",
+    summaryFeedback: "الملاحظات:",
+    summaryEmail: "البريد الإلكتروني:",
+    summaryPhone: "الهاتف:",
+    summaryCountry: "الدولة:",
+    summaryNotProvided: "لم يتم تقديمه",
+    exportButton: "تصدير إلى Excel (CSV)",
+    restartButton: "بدء استبيان جديد",
+    footerText: "مدعوم بواسطة NPS Survey Pro",
+  },
+};
